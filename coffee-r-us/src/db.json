@@ -1,0 +1,40 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Vanilla Bean",
+      "description": "Medium Roast, nutty flavor",
+      "origin": "Columbia",
+      "location": "Location 1",
+      "price": 10,
+      "image": "https://picsum.photos/200"
+    },
+    {
+      "id": 2,
+      "name": "House Blend",
+      "description": "Dark Roast, rich flavor",
+      "origin": "Vietnam",
+      "location": "Location 2",
+      "price": 12,
+      "image": "https://picsum.photos/201"
+    },
+    {
+      "id": 3,
+      "name": "Mocha Roast",
+      "description": "Sweet chocolate flavor",
+      "origin": "Kenya",
+      "location": "Location 3",
+      "price": 14,
+      "image": "https://picsum.photos/202"
+    },
+    {
+      "id": 4,
+      "name": "Espresso Gold",
+      "description": "Strong premium blend",
+      "origin": "Ethiopia",
+      "location": "Location 4",
+      "price": 15,
+      "image": "https://picsum.photos/203"
+    }
+  ]
+}
