@@ -1,16 +1,25 @@
-import { useContext, useEffect } from "react";
-import { ProductContext } from "../context/ProductContext";
+const BASE_URL = "http://localhost:3001/products";
 
-function useProducts() {
-  const { products, setProducts } = useContext(ProductContext);
+export async function addProduct(product) {
+  const response = await fetch(BASE_URL, {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(product)
+  });
 
-  useEffect(() => {
-    fetch("http://localhost:3001/products")
-      .then((res) => res.json())
-      .then((data) => setProducts(data));
-  }, [setProducts]);
-
-  return { products, setProducts };
+  return response.json();
 }
 
-export default useProducts;
+export async function updateProduct(id, product) {
+  const response = await fetch(`${BASE_URL}/${id}`, {
+    method: "PATCH",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(product)
+  });
+
+  return response.json();
+}
